@@ -35,4 +35,5 @@ client.on('guildMemberAdd', member => {
 });
 
 // Connexion du bot à Discord
-client.login('DISCORD_TOKEN');
+client.login(process.env.DISCORD_TOKEN);
+
